@@ -1,0 +1,85 @@
+---
+title: "Practical_1_Introduction_to_R/prac1_exercises.qmd"
+author: "Ethan Anderson"
+format: html
+---
+
+```{r}
+print(sqrt(2))
+round(3.98237892734987)
+round(3.1415926535, digits = 2)
+seq(2,200,5)
+seq(from=2, to=20, by=2)
+print(seq(from=4, by=2, to=20))
+```
+
+```{r}
+print(rep(2,4))
+print(rep(x=2, times=4))
+print(rep(times=4,x=2))
+
+print(rep(x=5, times=7))
+```
+```{r}
+my_variable <- 12
+my_variable <- 10
+print(my_variable)
+```
+
+```{r}
+x<-1
+print(x)
+
+y <- 1.74
+print(y)
+
+z <- 4e-3
+print(z)
+
+x <- "hello"
+print(x)
+
+y = TRUE
+print(y)
+print(class(y))
+print(class(x))
+print(class(z))
+```
+
+```{r}
+cell_ID_1 <- "CX1"
+cell_ID_2 <- "CX2"
+cell_1_treatment <- TRUE
+cell_2_treatment <- FALSE
+cells_1_before <- 5415
+cells_2_before <- 8123
+cells_1_after <- 1432
+cells_2_after <- 7543
+```
+
+```{r}
+print(TRUE + TRUE)
+print(TRUE + FALSE)
+print(5 + TRUE)
+
+x <- NA
+# NA represents a missing value, so testing it also gives an unknown value, not TRUE
+# therefore is.na() comes back true
+print(x == NA)
+print(is.na(x))
+
+x <- 0/0
+print(x)
+# special output - "Not a number"
+print(is.na(x))
+print(is.nan(x))
+
+round(2.5)
+round(3.5)
+# R uses a round to even system to avoid systematic bias
+
+print(1/0)
+print(-1/0)
+
+```
+
