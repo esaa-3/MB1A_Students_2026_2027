@@ -3,6 +3,10 @@ title: "Practical_1_Introduction_to_R/prac1_exercises.qmd"
 author: "Ethan Anderson"
 format: html
 ---
+```{r}
+library(tidyverse)
+library(gt)
+```
 
 ```{r}
 print(sqrt(2))
@@ -81,5 +85,62 @@ round(3.5)
 print(1/0)
 print(-1/0)
 
+vector_var <- 15
+my_first_vector <- c("hello",5,TRUE,vector_var)
+print(my_first_vector)
+
+```
+
+
+```{r}
+cell_ID <- c("CX1","CX2")
+treated <- c(TRUE,FALSE)
+num_cells_before <- c(5415,8123)
+num_cells_after <- c(1432,7543)
+```
+
+```{r}
+nice_food <- c("cheese", "beans", "potatoes")
+print(nice_food[1])
+
+all_my_pets <- c("dog", "horse", "guinea pig", "chicken", "cat")
+print(all_my_pets[4])
+
+vectorisation <- c(1,2,3,4,5)
+print(paste(vectorisation+10, sqrt(vectorisation)))
+
+x <- c(2,-4,6,-2)
+print(x*2)
+print(x>5)
+sum(x)
+abs(x)
+```
+
+```{r}
+fruits <- c("apple", "pear", "banana")
+
+first_data_frame <- tibble(
+  fruit = fruits,
+  length = c(22,30,55),
+  weight = c(150,165,170)
+)
+print(first_data_frame)
+gt(first_data_frame)
+
+cells <- tibble(
+  cell_ID = c(cell_ID_1, cell_ID_2),
+  treated = c(TRUE,FALSE),
+  num_cells_before = c(5415,8123),
+  num_cells_after = c(1432,7543)
+)
+gt(cells)
+```
+```{r}
+weather <- read.csv("weather_data.csv")
+ggplot(weather, aes(
+  x = date,
+  y = metric_value
+)) +
+  geom_line()
 ```
 
